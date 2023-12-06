@@ -5,12 +5,10 @@ This benchmark contains 750 deletions, duplications, inversions, insertions, inv
 
 Below we provide the links to the edited reference files as well as the `.vcf` and `.bed` files describing all of the groundtruth SV placement, as well as the type-specific SV length distributions.
 ![Context-free benchmark](https://github.com/PopicLab/insilicoSV/blob/main/docs/sample_imgs/context_free_bench.png)
-- ***Links to datasets***
 
 # Context-aware benchmark
 The second synthetic genome provides a context-aware benchmark in which an equal number (200 each) of deletions, duplications, inversions, dispersed duplications, inverted dispersed duplications, and translocations are placed throughout chromosome 1 through 22 of GRCh38 at positions that overlap repetitive genome elements to which those types have a known association. The SV-element associations that are included in this benchmark are those between L1 elements and dispersion-based events and deletions, duplications, and inversions. In order to provide a similarly unbiased evaluation set to the context-free genome described above, insilicoSV sampled L1 elements randomly (limiting the selections to be those L1 intervals at least 50bp in length) to be used as the source interval locations for the various SVs included in the output genome.
 
 Below we provide the links to the edited reference files as well as the `.vcf` and `.bed` files describing all of the groundtruth SV placement, as well as the type-specific SV length distributions.
 ![Context-free benchmark](https://github.com/PopicLab/insilicoSV/blob/main/docs/sample_imgs/context_aware_bench.png)
-- ***Links to datasets***
 
